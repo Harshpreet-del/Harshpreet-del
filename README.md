@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img alt="Idaten Jump — Flame Kaiser x Bloody Fang" src="./assets/header-dark.svg" width="100%">
-  </picture>
+  <img alt="Idaten Jump — 4-MTB Pack Chasing Flame Kaiser" src="./assets/race-hero-dark.svg" width="100%">
 </p>
 
 <p align="center">
