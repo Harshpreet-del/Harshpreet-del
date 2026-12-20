@@ -87,6 +87,20 @@ status: "tuning, riding, shipping"
   </picture>
 </p>
 
+### `$ gh stats --rider Harshpreet-del`
+
+<p align="center">
+  <img alt="Harshpreet-del GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&hide=commits,contribs&bg_color=0d0a0e&title_color=ffb703&icon_color=ff4d00&text_color=e2e8f0&ring_color=e11d48&v=2" height="165">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img alt="Dual MTB Track Divider" src="./assets/divider-dark.svg" width="100%">
+  </picture>
+</p>
+
 ### `// PIT CREW CONNECT`
 
 <p align="center">
