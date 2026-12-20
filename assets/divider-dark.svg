@@ -1,0 +1,44 @@
+<svg viewBox="0 0 900 36" width="900" height="36" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="railGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4d00"/>
+      <stop offset="50%" stop-color="#ffb703"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <style>
+      @keyframes rideR { 0% { transform: translateX(-60px); } 100% { transform: translateX(940px); } }
+      @keyframes rideL { 0% { transform: translateX(940px); } 100% { transform: translateX(-60px); } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes dash { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
+      .fk { animation: rideR 7.2s linear infinite; }
+      .bf { animation: rideL 8.4s linear infinite; animation-delay: -3s; }
+      .w { transform-box: fill-box; transform-origin: center; animation: spin 0.6s linear infinite; }
+      .d { stroke-dasharray: 12 12; animation: dash 1s linear infinite; }
+    </style>
+  </defs>
+  <line x1="0" y1="26" x2="900" y2="26" stroke="url(#railGrad)" stroke-width="2" opacity="0.7"/>
+  <line x1="0" y1="30" x2="900" y2="30" stroke="#ffb703" stroke-width="1" class="d" opacity="0.45"/>
+
+  <!-- Flame Kaiser mini MTB -->
+  <g transform="translate(0, 16)" class="fk">
+    <path d="M-12,7 L-38,3 L-28,7 L-42,10 L-12,10 Z" fill="#ff4d00" opacity="0.8"/>
+    <g transform="translate(-10, 8)" class="w"><circle r="6" fill="none" stroke="#ff4d00" stroke-width="2"/></g>
+    <g transform="translate(11, 8)" class="w"><circle r="6" fill="none" stroke="#ffb703" stroke-width="2"/></g>
+    <polyline points="-10,8 -1,1 7,1 11,8" fill="none" stroke="#ffb703" stroke-width="2"/>
+    <circle cx="4" cy="-6" r="2.8" fill="#f8fafc"/>
+  </g>
+
+  <!-- Bloody Fang mini MTB -->
+  <g transform="translate(0, 16)" class="bf">
+    <g transform="scale(-1, 1)">
+      <path d="M-12,7 L-38,3 L-28,7 L-42,10 L-12,10 Z" fill="#e11d48" opacity="0.8"/>
+      <g transform="translate(-10, 8)" class="w"><circle r="6" fill="none" stroke="#e11d48" stroke-width="2"/></g>
+      <g transform="translate(11, 8)" class="w"><circle r="6" fill="none" stroke="#fb7185" stroke-width="2"/></g>
+      <polyline points="-10,8 -1,1 7,1 11,8" fill="none" stroke="#fb7185" stroke-width="2"/>
+      <circle cx="4" cy="-6" r="2.8" fill="#e2e8f0"/>
+    </g>
+  </g>
+
+  <!-- Center diamond marker -->
+  <polygon points="450,18 460,26 450,34 440,26" fill="#0d0f14" stroke="url(#railGrad)" stroke-width="2"/>
+</svg>

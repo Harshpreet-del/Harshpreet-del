@@ -1,0 +1,49 @@
+<svg viewBox="0 0 900 105" width="900" height="105" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb703"/>
+      <stop offset="55%" stop-color="#ff4d00"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <style>
+      @keyframes pulse { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+      .lit { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="900" height="105" rx="12" fill="#0e0b10" stroke="#3d181e" stroke-width="1.8"/>
+  <text x="26" y="30" fill="#ffb703" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="800" letter-spacing="1.5">
+    10 GOLD EMBLEMS TO ESCAPE THE X-ZONE
+  </text>
+  <text x="874" y="30" text-anchor="end" fill="#fb7185" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="800">
+    7 / 10 COLLECTED
+  </text>
+
+  <!-- 10 Emblem Slots (7 lit, 3 remaining) -->
+  <g transform="translate(26, 46)">
+    <rect x="0"   width="76" height="36" rx="6" fill="url(#pGrad)" class="lit"/>
+    <rect x="85"  width="76" height="36" rx="6" fill="url(#pGrad)" class="lit"/>
+    <rect x="170" width="76" height="36" rx="6" fill="url(#pGrad)" class="lit"/>
+    <rect x="255" width="76" height="36" rx="6" fill="url(#pGrad)" class="lit"/>
+    <rect x="340" width="76" height="36" rx="6" fill="url(#pGrad)" class="lit"/>
+    <rect x="425" width="76" height="36" rx="6" fill="url(#pGrad)" class="lit"/>
+    <rect x="510" width="76" height="36" rx="6" fill="url(#pGrad)" class="lit"/>
+    <rect x="595" width="76" height="36" rx="6" fill="#18121a" stroke="#3d181e" stroke-width="1.5"/>
+    <rect x="680" width="76" height="36" rx="6" fill="#18121a" stroke="#3d181e" stroke-width="1.5"/>
+    <rect x="765" width="76" height="36" rx="6" fill="#18121a" stroke="#3d181e" stroke-width="1.5"/>
+
+    <g fill="#0b0d14" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="900" text-anchor="middle">
+      <text x="38"  y="24">★</text>
+      <text x="123" y="24">★</text>
+      <text x="208" y="24">★</text>
+      <text x="293" y="24">★</text>
+      <text x="378" y="24">★</text>
+      <text x="463" y="24">★</text>
+      <text x="548" y="24">★</text>
+    </g>
+    <g fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" text-anchor="middle">
+      <text x="633" y="23">08</text>
+      <text x="718" y="23">09</text>
+      <text x="803" y="23">10</text>
+    </g>
+  </g>
+</svg>
