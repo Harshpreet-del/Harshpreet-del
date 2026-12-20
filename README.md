@@ -95,12 +95,6 @@ status: "tuning, riding, shipping"
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&bg_color=fffaf5&title_color=b45309&icon_color=ea580c&text_color=0f172a&ring_color=be123c">
     <img alt="Harshpreet-del GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&bg_color=0d0a0e&title_color=ffb703&icon_color=ff4d00&text_color=e2e8f0&ring_color=e11d48" height="165">
   </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshpreet-del&layout=compact&hide_border=true&bg_color=0d0a0e&title_color=fb7185&text_color=e2e8f0">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshpreet-del&layout=compact&hide_border=true&bg_color=fffaf5&title_color=be123c&text_color=0f172a">
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshpreet-del&layout=compact&hide_border=true&bg_color=0d0a0e&title_color=fb7185&text_color=e2e8f0" height="165">
-  </picture>
 </p>
 
 <p align="center">
