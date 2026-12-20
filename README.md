@@ -91,9 +91,9 @@ status: "tuning, riding, shipping"
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&hide=contribs&commits_year=2026&bg_color=0d0a0e&title_color=ffb703&icon_color=ff4d00&text_color=e2e8f0&ring_color=e11d48">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&hide=contribs&commits_year=2026&bg_color=fffaf5&title_color=b45309&icon_color=ea580c&text_color=0f172a&ring_color=be123c">
-    <img alt="Harshpreet-del GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&hide=contribs&commits_year=2026&bg_color=0d0a0e&title_color=ffb703&icon_color=ff4d00&text_color=e2e8f0&ring_color=e11d48" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&hide=contribs,commits&bg_color=0d0a0e&title_color=ffb703&icon_color=ff4d00&text_color=e2e8f0&ring_color=e11d48">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&hide=contribs,commits&bg_color=fffaf5&title_color=b45309&icon_color=ea580c&text_color=0f172a&ring_color=be123c">
+    <img alt="Harshpreet-del GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Harshpreet-del&show_icons=true&hide_border=true&hide=contribs,commits&bg_color=0d0a0e&title_color=ffb703&icon_color=ff4d00&text_color=e2e8f0&ring_color=e11d48" height="165">
   </picture>
 </p>
 
