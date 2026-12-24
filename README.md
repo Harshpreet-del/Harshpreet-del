@@ -43,7 +43,7 @@
 ### `// X-ZONE FACTION BANNER`
 
 <p align="center">
-  <img alt="Idaten Jump — 5-MTB Faction Banner" src="./assets/idaten-team-banner.png" width="100%">
+  <img alt="Idaten Jump — 5-MTB Anime Faction Banner (Imperial X, Flame Kaiser, Thunder Emperor, Bloody Fang, Aero Scissors)" src="./assets/idaten-team-banner.jpg" width="100%">
 </p>
 
 ### `$ cat ~/xzone/pack.yml`
