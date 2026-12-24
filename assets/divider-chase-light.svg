@@ -1,0 +1,20 @@
+<svg viewBox="0 0 900 26" width="900" height="26" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="34%" stop-color="#ff4d00"/>
+      <stop offset="67%" stop-color="#ffe119"/>
+      <stop offset="100%" stop-color="#dc143c"/>
+    </linearGradient>
+    <style>
+      @keyframes streak { from { stroke-dashoffset: 180; } to { stroke-dashoffset: 0; } }
+      .s { stroke-dasharray: 48 132; animation: streak 1.6s linear infinite; }
+      .s2 { stroke-dasharray: 32 148; animation: streak 1.2s linear infinite reverse; }
+    </style>
+  </defs>
+  <line x1="0" y1="13" x2="900" y2="13" stroke="#e9d5ff" stroke-width="2.5"/>
+  <line x1="0" y1="13" x2="900" y2="13" stroke="url(#g)" stroke-width="2.8" class="s"/>
+  <line x1="0" y1="13" x2="900" y2="13" stroke="url(#g)" stroke-width="1.6" opacity="0.7" class="s2"/>
+  <polygon points="450,3 464,13 450,23 436,13" fill="#ffffff" stroke="url(#g)" stroke-width="2.2"/>
+  <circle cx="450" cy="13" r="3" fill="#ffe119"/>
+</svg>
